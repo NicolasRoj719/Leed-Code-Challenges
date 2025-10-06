@@ -11,13 +11,13 @@ int main(int argc, char* argv[]){
         arr.push_back(entry);
     }
     
+    std::cout << "Array : ";
     for(std::size_t i = 0; i < arr.size(); i++){
         std::cout << arr[i] << " ";
     }
-        std::cout << std::endl;
-    //int arr [] = {1, 4, 10, 11, 25};
+    std::cout << std::endl;
+    std::cout << "Target Value: " << target << std::endl;
     int sol [2] {0, 0};
-    //int len_array = sizeof(arr)/sizeof(int);
     int sum {0};
     bool flag {false};
 
