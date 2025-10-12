@@ -9,6 +9,7 @@ int main(int argc, char* argv[]){
         std::cout << "./TwoSum.exe 2 10 15 20 60 80" << std::endl;
         std::cout << "Array (min two elements): \n" << "2 10 15 20 60" << std::endl;
         std::cout << "Target value: " << "80 " << std::endl;
+        return 1;
     }
     else{
         int target = std::stoi(argv[argc - 1]);
@@ -52,5 +53,5 @@ int main(int argc, char* argv[]){
             std::cout << "There exist no pair of different indices in the array that add up to " << target << std::endl;
         }
     }
-    
+    return 0;    
 }
